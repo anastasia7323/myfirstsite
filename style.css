@@ -1,0 +1,65 @@
+body{
+    font-family: Verdana, sans-serif;
+    background-color: #f0f0f0;
+    text-align: center;
+}
+h1{ 
+    color: darkblue;
+    text-transform: uppercase;
+}
+.about{ 
+      background-color: lightgray;
+      padding: 20px;
+      width: 500px;
+      margin: 20px auto;
+}
+.wrapper {
+           display: grid;
+           grid-template-columns: repeat(3, 1fr);
+           gap: 1rem;
+}
+.card img {
+            width: 100%;
+}
+h1 {
+    background: rgb(159, 230, 222);
+}
+.rpg-starts {
+   background: #222;
+   color: white;
+   padding: 20px;
+   border-radius: 10px;
+   display: flex;
+   flex-direction: column;
+   gap: 15px;
+}
+.progress-bar {
+    background: #444;
+    height: 20px;
+    width: 100%;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.hill {
+    height: 100%;
+}
+.creative {
+    width: 80%;
+    background: orange;
+}
+.logic {
+    width: 70%;
+    background: green;
+}
+.phone {
+    color: red;
+}
+.phone.number {
+    color:aqua;
+}
+#email {
+    color: orange;
+}
+div span {
+    color: blue;
+}
